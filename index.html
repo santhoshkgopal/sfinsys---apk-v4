@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Sfinsys App</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #020617;
+            color: #f8fafc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .card {
+            background: #0f172a;
+            border: 1px solid #1e293b;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+            padding: 32px 24px 24px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #fbbf24, #d97706);
+            color: #1e1b4b;
+            font-size: 40px;
+            font-weight: 900;
+            border-radius: 20px;
+            border: 2px solid #fcd34d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 20px;
+            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+        }
+        h1 {
+            margin: 0 0 6px;
+            font-size: 26px;
+            font-weight: 900;
+            color: #ffffff;
+        }
+        .subtitle {
+            font-size: 13px;
+            font-weight: 600;
+            color: #fbbf24;
+            margin-bottom: 6px;
+        }
+        .version {
+            font-size: 13px;
+            color: #94a3b8;
+            margin-bottom: 24px;
+        }
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #1e1b4b;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 800;
+            padding: 14px 28px;
+            border-radius: 10px;
+            width: 100%;
+            box-sizing: border-box;
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+            transition: background 0.2s ease, transform 0.1s ease;
+        }
+        .download-btn:hover {
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+        }
+        .desktop-btn {
+            display: inline-block;
+            margin-top: 12px;
+            background: #1e293b;
+            color: #fbbf24;
+            border: 1px solid #334155;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 12px 24px;
+            border-radius: 10px;
+            width: 100%;
+            box-sizing: border-box;
+            transition: background 0.2s ease, border-color 0.2s ease;
+        }
+        .desktop-btn:hover {
+            background: #334155;
+            border-color: #fbbf24;
+        }
+        .password-note {
+            margin-top: 16px;
+            background-color: rgba(245, 158, 11, 0.1);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            color: #fcd34d;
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .password-note span {
+            color: #ffffff;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+        .instructions {
+            margin-top: 20px;
+            text-align: left;
+            background-color: #1e293b;
+            padding: 16px;
+            border-radius: 10px;
+            font-size: 13px;
+            color: #cbd5e1;
+            border: 1px solid #334155;
+        }
+        .instructions strong {
+            color: #fbbf24;
+            display: block;
+            margin-bottom: 6px;
+        }
+        .instructions ol {
+            margin: 0;
+            padding-left: 18px;
+        }
+        .instructions li {
+            margin-bottom: 4px;
+        }
+        .instructions b {
+            color: #ffffff;
+        }
+        .footer {
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid #1e293b;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+        .footer span {
+            color: #fbbf24;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="app-icon">S</div>
+        <h1>Sfinsys</h1>
+        <div class="subtitle">Master Combined Ledger</div>
+        <div class="version">Android Application (APK)</div>
+        
+        <a href="./Finsys.apk" download="Finsys.apk" class="download-btn">
+            Download Finsys.apk
+        </a>
+
+
+        <a href="https://santhoshkgopal.github.io/sfinsys/" target="_blank" rel="noopener noreferrer" class="desktop-btn">
+            For Desktop Link — Click Here
+        </a>
+
+        <div class="password-note">
+            Note: Default Password — <span>1234</span>
+        </div>
+
+        <div class="instructions">
+            <strong>Installation Guide:</strong>
+            <ol>
+                <li>Tap the <b>Download Sfinsys.apk</b> button above.</li>
+                <li>If prompted by your browser, tap <b>Download anyway</b>.</li>
+                <li>Open the downloaded file from your notifications or <b>Downloads</b> folder.</li>
+                <li>If asked, enable <b>Install from Unknown Sources</b> in your phone settings, then tap <b>Install</b>.</li>
+            </ol>
+        </div>
+
+        <div class="footer">
+            Maintained and developed by <span>Santhoshgopal</span>
+        </div>
+    </div>
+
+</body>
+</html>
